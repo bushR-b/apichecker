@@ -1,0 +1,9 @@
+requests
+openapi-spec-validator
+jsonschema
+rich
+argparse
+jinja2
+aiohttp
+pdfkit
+pyyaml

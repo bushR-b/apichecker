@@ -1,0 +1,1 @@
+Api checker CLI реализация
